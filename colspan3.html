@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rowspan & Colspan Table</title>
+  <style>
+    table {
+      border-collapse: collapse;
+      width: 80%;
+      margin: 40px auto;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    th, td {
+      border: 1px solid black;
+      padding: 10px;
+    }
+
+    th {
+      background-color:whitesmoke;
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <tr>
+      <th colspan="2">Name</th>
+      <th>Class</th>
+      <th>School</th>
+    </tr>
+
+    
+    <tr>
+      <td rowspan="2">Sachin</td>
+      <td rowspan="2">Tendulkar</td>
+      <td>11</td>
+      <td rowspan="2">MI</td>
+    </tr>
+    <tr>
+      <td>A</td>
+    </tr>
+
+    
+    <tr>
+      <td rowspan="2">Virat</td>
+      <td rowspan="2">Kohli</td>
+      <td>3</td>
+      <td rowspan="2">RCB</td>
+    </tr>
+    <tr>
+      <td>B</td>
+    </tr>
+
+    
+    <tr>
+      <td rowspan="2">Sourav</td>
+      <td rowspan="2">Ganguly</td>
+      <td>5</td>
+      <td rowspan="2">KKR</td>
+    </tr>
+    <tr>
+      <td>C</td>
+    </tr>
+  </table>
+
+</body>
+</html>

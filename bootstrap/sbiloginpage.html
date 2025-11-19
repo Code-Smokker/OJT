@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SBI Login Page</title>
+
+    <!-- Your Bootstrap Links -->
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/bootstrap-icons.css">
+</head>
+
+<body class="bg-light">
+
+<!-- Top Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary p-2">
+    <div class="container-fluid">
+        <span class="navbar-brand fw-bold">SBI ONLINE</span>
+
+        <div class="navbar-nav">
+            <a class="nav-link text-white" href="#">Home</a>
+            <a class="nav-link text-white" href="#">Products</a>
+            <a class="nav-link text-white" href="#">Help</a>
+            <a class="nav-link text-white" href="#">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Sub Header -->
+<div class="bg-info text-white p-2 small">
+    Welcome to Personal Internet Banking
+</div>
+
+<div class="container my-4">
+    <div class="row">
+
+        <!-- Login Box -->
+        <div class="col-md-7">
+            <div class="card p-3 shadow-sm">
+                <h6 class="fw-bold mb-3">Login to OnlineSBI</h6>
+
+                <p class="text-danger small mb-2">
+                    <b>CARE:</b> Username and password are case sensitive.
+                </p>
+
+                <form>
+
+                    <label class="form-label small">Username*</label>
+                    <input class="form-control form-control-sm mb-3" type="text">
+
+                    <label class="form-label small">Password*</label>
+                    <input class="form-control form-control-sm mb-2" type="password">
+
+                    <div class="small mb-3">
+                        <a href="#" class="d-block mb-1">New User? Register here</a>
+                        <a href="#" class="d-block">Forgot Username / Password</a>
+                    </div>
+
+                    <div class="form-check mb-3">
+                        <input type="checkbox" class="form-check-input" id="kb">
+                        <label class="form-check-label small" for="kb">Enable Virtual Keyboard</label>
+                    </div>
+
+                    <label class="form-label small">Enter Captcha*</label>
+                    <div class="border p-2 d-inline-block text-danger fw-bold mb-2" style="text-decoration: line-through;">
+                        3yg48
+                    </div>
+
+                    <div class="mb-2 small">
+                        <div class="form-check form-check-inline">
+                            <input type="radio" name="cap" checked class="form-check-input">
+                            <label class="form-check-label">Image Captcha</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input type="radio" name="cap" class="form-check-input">
+                            <label class="form-check-label">Audio Captcha</label>
+                        </div>
+                    </div>
+
+                    <input class="form-control form-control-sm mb-3" type="text" placeholder="Enter captcha">
+
+                    <button class="btn btn-primary btn-sm">Login</button>
+                    <button type="reset" class="btn btn-secondary btn-sm">Reset</button>
+
+                </form>
+
+                <p class="small mt-3 mb-0">
+                    For better security, use the Online Virtual Keyboard to login.
+                </p>
+            </div>
+        </div>
+
+        <!-- Right Box -->
+        <div class="col-md-5 mt-3 mt-md-0">
+            <div class="card p-3 bg-light shadow-sm text-center">
+                <p class="mb-3 small">
+                    <b>Dear Customer,</b><br>
+                    OTP based login & mandatory password change provide added security.
+                </p>
+
+                <div class="bg-warning rounded-circle d-flex justify-content-center align-items-center mx-auto"
+                     style="width:150px; height:150px;">
+                    <span class="fw-bold">BE VIGILANT<br>BE SAFE</span>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bottom 3 Info Boxes -->
+    <div class="row mt-4">
+        <div class="col-md-4 mb-3">
+            <div class="card p-3 text-center small shadow-sm">
+                Never share your password, OTP, PIN, or card details.
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card p-3 text-center small shadow-sm">
+                Trouble logging in? Use the help and recovery links.
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-3">
+            <div class="card p-3 text-center small shadow-sm">
+                This site uses secure encryption and trusted certification.
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

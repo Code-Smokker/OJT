@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/bootstrap-icons.svg">
+    <style>
+        dl{
+            width: 400px;
+            margin-top: 50px;
+            
+            height: 600px;
+            background-color: azure;
+        }
+    </style>
+</head>
+<body class="container fluid"> 
+    <dl class ="border border-success border-4 rounded-4 m-5 p-5">
+        <h2>Register User</h2>
+        <dt>Username</dt>
+        <dd><input type="text" name="username"></dd>
+        <dt>Password</dt>
+        <dd><input type="password" name="password"></dd>
+        <dt>Email</dt>
+        <dd><input type="email" name="email"></dd>
+        <DT>Select City</DT>
+        <dd>
+            <select>
+                <option>New York</option>
+                <option>Los Angeles</option>
+                <option>Chicago</option>
+                <option>Houston</option>
+                <option>Phoenix</option>
+                <option>BENGALURU</option>
+                <option>PRAYAGRAJ</option>
+                <option>Chicago</option>
+                <option>Houston</option>
+                <option>Phoenix</option>
+            </select>
+        <dt>Price Range</dt>
+        <dd>
+            <input type="range" name="price" min="1000" max="50000">
+        </dd>
+        <dt>Profile Picture</dt>
+        <dd>
+            <input type="file" name="profilepic">
+        </dd>  
+        <dt>SUBSCRIBED</dt>
+        <dd>
+            <input type="checkbox" name="subscribed"> Yes
+        </dd> 
+        
+        
+        
+        <button class="bg-primary text-white" >submit</button>
+    </dl>
+    
+    
+</body>
+</html>

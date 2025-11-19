@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Taylor & Maclaurin Series Quiz</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    .question { margin-bottom: 20px; padding: 10px; border: 1px solid #ccc; border-radius: 8px; }
+    .options label { display: block; margin-bottom: 5px; cursor: pointer; }
+    .result { margin-top: 10px; font-weight: bold; }
+    .explanation { margin-top: 5px; font-style: italic; color: #444; }
+    button { margin-top: 10px; padding: 5px 10px; border-radius: 5px; cursor: pointer; }
+    #score { margin-top: 20px; font-size: 18px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Interactive Quiz: Taylor & Maclaurin Series</h1>
+  <form id="quizForm">
+
+    <div class="question" id="q1">
+      <p><b>1.</b> Which of the following best describes Taylor’s theorem?</p>
+      <div class="options">
+        <label><input type="radio" name="q1" value="a"> (a) Every continuous function can be represented by a polynomial</label>
+        <label><input type="radio" name="q1" value="b"> (b) A differentiable function can be approximated near a point by a polynomial plus a remainder term</label>
+        <label><input type="radio" name="q1" value="c"> (c) Every periodic function can be written as a series of sines and cosines</label>
+        <label><input type="radio" name="q1" value="d"> (d) None of the above</label>
+      </div>
+      <div class="result"></div>
+      <div class="explanation"></div>
+    </div>
+
+    <div class="question" id="q2">
+      <p><b>2.</b> The Taylor series expansion of ln(x) about x=1 up to 4 terms is:</p>
+      <div class="options">
+        <label><input type="radio" name="q2" value="a"> (a) (x-1) - (x-1)^2/2 + (x-1)^3/3 - (x-1)^4/4</label>
+        <label><input type="radio" name="q2" value="b"> (b) (x-1) + (x-1)^2/2 + (x-1)^3/3 + (x-1)^4/4</label>
+        <label><input type="radio" name="q2" value="c"> (c) ln(1+x) expansion</label>
+        <label><input type="radio" name="q2" value="d"> (d) None of these</label>
+      </div>
+      <div class="result"></div>
+      <div class="explanation"></div>
+    </div>
+
+    <div class="question" id="q3">
+      <p><b>3.</b> The Taylor expansion of sin(x) about x=π/4 up to 3rd order is:</p>
+      <div class="options">
+        <label><input type="radio" name="q3" value="a"> (a) sin(π/4) + (x-π/4)cos(π/4) - (x-π/4)^2/2·sin(π/4) - (x-π/4)^3/6·cos(π/4)</label>
+        <label><input type="radio" name="q3" value="b"> (b) sin(π/4) + (x-π/4)sin(π/4)</label>
+        <label><input type="radio" name="q3" value="c"> (c) sin(x) = x - x^3/6</label>
+        <label><input type="radio" name="q3" value="d"> (d) None of the above</label>
+      </div>
+      <div class="result"></div>
+      <div class="explanation"></div>
+    </div>
+
+    <div class="question" id="q4">
+      <p><b>4.</b> Using Taylor’s series, the approximate value of √(4.1) up to three terms is:</p>
+      <div class="options">
+        <label><input type="radio" name="q4" value="a"> (a) 2.05</label>
+        <label><input type="radio" name="q4" value="b"> (b) 2.0247</label>
+        <label><input type="radio" name="q4" value="c"> (c) 2.0101</label>
+        <label><input type="radio" name="q4" value="d"> (d) 2.5</label>
+      </div>
+      <div class="result"></div>
+      <div class="explanation"></div>
+    </div>
+
+    <div class="question" id="q5">
+      <p><b>5.</b> The Taylor series expansion of e^x about x=2 up to the quadratic term is:</p>
+      <div class="options">
+        <label><input type="radio" name="q5" value="a"> (a) e^2 + e^2(x-2) + (e^2/2)(x-2)^2</label>
+        <label><input type="radio" name="q5" value="b"> (b) e^2 + (x-2) + (x-2)^2/2</label>
+        <label><input type="radio" name="q5" value="c"> (c) e^2(1+x)</label>
+        <label><input type="radio" name="q5" value="d"> (d) None</label>
+      </div>
+      <div class="result"></div>
+      <div class="explanation"></div>
+    </div>
+
+    <div class="question" id="q6">
+      <p><b>6.</b> The Maclaurin series is a special case of the Taylor series when:</p>
+      <div class="options">
+        <label><input type="radio" name="q6" value="a"> (a) Expansion is about x=1</label>
+        <label><input type="radio" name="q6" value="b"> (b) Expansion is about x=0</label>
+        <label><input type="radio" name="q6" value="c"> (c) Expansion is about x=∞</label>
+        <label><input type="radio" name="q6" value="d"> (d) None of these</label>
+      </div>
+      <div class="result"></div>
+      <div class="explanation"></div>
+    </div>
+
+    <div class="question" id="q7">
+      <p><b>7.</b> The Maclaurin expansion of cos(x) up to x^6 is:</p>
+      <div class="options">
+        <label><input type="radio" name="q7" value="a"> (a) 1 - x^2/2! + x^4/4! - x^6/6!</label>
+        <label><input type="radio" name="q7" value="b"> (b) 1 + x + x^2/2!</label>
+        <label><input type="radio" name="q7" value="c"> (c) sin(x) expansion</label>
+        <label><input type="radio" name="q7" value="d"> (d) None of these</label>
+      </div>
+      <div class="result"></div>
+      <div class="explanation"></div>
+    </div>
+
+    <div class="question" id="q8">
+      <p><b>8.</b> The Maclaurin expansion of e^x up to x^4 is:</p>
+      <div class="options">
+        <label><input type="radio" name="q8" value="a"> (a) 1 + x + x^2/2! + x^3/3! + x^4/4!</label>
+        <label><input type="radio" name="q8" value="b"> (b) 1 + x + x^2/2 + x^3</label>
+        <label><input type="radio" name="q8" value="c"> (c) 1 + x</label>
+        <label><input type="radio" name="q8" value="d"> (d) None</label>
+      </div>
+      <div class="result"></div>
+      <div class="explanation"></div>
+    </div>
+
+    <div class="question" id="q9">
+      <p><b>9.</b> The Maclaurin expansion of ln(1+x) up to x^3 is:</p>
+      <div class="options">
+        <label><input type="radio" name="q9" value="a"> (a) x - x^2/2 + x^3/3</label>
+        <label><input type="radio" name="q9" value="b"> (b) x + x^2/2 + x^3/3</label>
+        <label><input type="radio" name="q9" value="c"> (c) ln(x) series</label>
+        <label><input type="radio" name="q9" value="d"> (d) None</label>
+      </div>
+      <div class="result"></div>
+      <div class="explanation"></div>
+    </div>
+
+    <div class="question" id="q10">
+      <p><b>10.</b> The Maclaurin expansion of sin(x) up to x^5 is:</p>
+      <div class="options">
+        <label><input type="radio" name="q10" value="a"> (a) x - x^3/3! + x^5/5!</label>
+        <label><input type="radio" name="q10" value="b"> (b) x + x^2/2</label>
+        <label><input type="radio" name="q10" value="c"> (c) cos(x) expansion</label>
+        <label><input type="radio" name="q10" value="d"> (d) None</label>
+      </div>
+      <div class="result"></div>
+      <div class="explanation"></div>
+    </div>
+
+    <button type="button" onclick="checkAnswers()">Submit Quiz</button>
+  </form>
+
+  <div id="score"></div>
+
+  <script>
+    const answers = {
+      q1: ['b', 'Taylor theorem approximates differentiable functions near a point by a polynomial plus remainder.'],
+      q2: ['a', 'Expansion of ln(x) about x=1 is (x-1) - (x-1)^2/2 + (x-1)^3/3 - (x-1)^4/4.'],
+      q3: ['a', 'Taylor expansion uses derivatives of sin(x) at π/4: sin, cos, -sin, -cos.'],
+      q4: ['b', 'Expanding √x at x=4: f(x)≈2 + (0.1)/(2·2) - (0.1^2)/(8·2^3).'],
+      q5: ['a', 'For e^x, derivatives remain e^x. At x=2, expansion is e^2 + e^2(x-2) + (e^2/2)(x-2)^2.'],
+      q6: ['b', 'Maclaurin is Taylor’s series centered at x=0.'],
+      q7: ['a', 'cos(x) = 1 - x^2/2! + x^4/4! - x^6/6! + …'],
+      q8: ['a', 'e^x expansion: 1 + x + x^2/2! + x^3/3! + x^4/4!'],
+      q9: ['a', 'ln(1+x) expansion: x - x^2/2 + x^3/3 - …'],
+      q10: ['a', 'sin(x) expansion: x - x^3/3! + x^5/5! - …']
+    };
+
+    function checkAnswers() {
+      let score = 0;
+      let total = Object.keys(answers).length;
+      for (let q in answers) {
+        const selected = document.querySelector(`input[name="${q}"]:checked`);
+        const resultDiv = document.querySelector(`#${q} .result`);
+        const explanationDiv = document.querySelector(`#${q} .explanation`);
+        if (selected) {
+          if (selected.value === answers[q][0]) {
+            resultDiv.textContent = '✅ Correct';
+            resultDiv.style.color = 'green';
+            score++;
+          } else {
+            resultDiv.textContent = '❌ Wrong';
+            resultDiv.style.color = 'red';
+          }
+          explanationDiv.textContent = 'Explanation: ' + answers[q][1];
+        } else {
+          resultDiv.textContent = '⚠️ Not attempted';
+          resultDiv.style.color = 'orange';
+          explanationDiv.textContent = '';
+        }
+      }
+      document.getElementById('score').textContent = `Final Score: ${score} / ${total}`;
+    }
+  </script>
+</body>
+</html>

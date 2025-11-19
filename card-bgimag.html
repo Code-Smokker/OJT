@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style type="text/css">
+
+        .women-fashion{
+            background-image: url(./public/images/women.jpg);
+            background-size: cover;
+            opacity: 0.5;
+        }
+        .women-fashion:hover{
+            opacity: 1;
+
+        }
+        .men-fashion:hover{
+            opacity: 1;
+        }
+        .kids-fashion:hover{
+            opacity: 1;
+        }
+        .men-fashion{
+            background-image: url(./public/images/menfashion.jpeg);
+            background-size: cover;
+            opacity: 0.5;
+        }
+        .kids-fashion{
+            background-image: url(./public/images/kidfashion.jpeg);
+            background-size: cover;
+            opacity: 0.5;
+        }
+        
+        main{
+            display: grid;
+            grid-template-columns: 4fr 4fr 4fr;
+            grid-gap: 10px;
+            height: 500px;
+        }
+        .header{
+            text-align: center;
+            justify-content: center;
+            color: white;
+            font-weight: bold;
+            font-size: 40px;
+            text-shadow: 0cap;
+        }
+        .footer{
+            text-align:center ;
+            margin-bottom: ;
+            
+        }
+
+    </style>
+</head>
+<body>
+    <main>
+        <div class="women-fashion">
+            <div class="header">
+                <p>WOMEN</p>
+            </div>
+            <div class="footer">
+                <button>Shop WOMEN</button>
+            </div>
+        </div>
+        <div class="men-fashion">
+            <div class="header">
+                <p>MEN</p>
+            </div>
+            <div class="footer">
+                <button>Shop MENS</button>
+            </div>
+        </div>
+        <div class="kids-fashion">
+            <div class="header">
+                <p>KIDS</p>
+            </div>
+            <div class="footer">
+                <button>Shop KIDS</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- reminf while teaching FORMS -->
+    <img srcset="" decoding="async|use-credentials" 
+                   crossorigin="use-credentials">
+    
+</body>
+</html>

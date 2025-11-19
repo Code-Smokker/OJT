@@ -1,0 +1,86 @@
+        header{
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+        }
+
+        .headerTitle{
+            color: blue;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        div nav{
+            margin-top: 10px;
+        }
+
+        nav span{
+            padding: 8px;
+        }
+
+        .cartCount{
+            display: inline-block;
+            border-radius: 19px;
+            background-color: red;
+            height: 10px;
+            width: 10px;
+            text-align: center;
+            padding: 5px;
+            font-size: 15px;
+            color: white;
+            
+
+        }
+
+        .headerback{
+            background-color: rgb(255, 132, 9);
+            margin: 1px;
+            padding: 10px;
+        }
+
+        article{
+            background-color: rgb(0, 83, 217);
+            color: white;
+            padding: 8px;
+        }
+
+        footer{
+            background-color: black;
+            color: white;
+            margin-top: 25px;
+            padding: 45px;
+            display: grid;
+            grid-template-columns: 2.4fr 2.4fr 2.4fr 2.4fr 2.4fr ;
+        }
+
+        .footerTitle{
+            color: grey;
+            font-weight: bold;
+            font-size: 23px;
+            padding-top: 55px;
+            margin-bottom: 19px;
+        }
+
+        .footerIcons{
+            color: gray;
+            font-size: 15px;
+            margin-top: 20px;
+        }
+
+        .bi-lightning-charge-fill{
+            color: goldenrod;
+        }
+
+        .nav-page{
+            font-weight: bold;
+            
+        }
+
+        .nav-ico{
+            font-weight: bold;
+        }
+
+        .FootertitleInfo{
+            font-weight: bold;
+
+        }

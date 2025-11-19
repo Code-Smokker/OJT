@@ -1,0 +1,155 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    height: 100vh;
+    background-size: cover;
+}
+
+.shade{
+    background-color: rgba(0, 0, 0, 0.7);
+    height: 100vh;
+    width: 100vw;
+    margin: -8px;
+    margin-bottom: 8px;
+    }
+
+.header-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: red;
+}
+
+.Netflix{
+    font-weight: bold;
+    font-size: 39px;
+    margin: 25px;
+    margin-left: 150px;
+}
+
+.titleButton{
+    margin: 25px;
+    margin-right: 120px;
+    font-size: 20px;
+}
+
+.title-lang{
+    border: 3px solid black;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 10px;
+}
+
+.bi-translate{
+    padding-right: 10px;
+}
+
+.bi-box-arrow-in-right{
+    padding-left: 2px;
+}
+
+.title-sign{
+    border: 3px solid black;
+    background-color: rgba(255, 0, 0, 0.9);
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    padding: 10px;
+}
+
+.main-content{
+    display: flex;
+    flex-direction: column;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    /* width: 100vw; */
+}
+
+.uni{
+    font-size: 60px;
+    font-weight: bold;
+    margin-bottom: 130px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    padding-top: 100px;
+    color: white;
+    margin-top: 50px;
+}
+
+.price{
+    font-size: 20px;
+    font-weight: bold;
+    text-align: center;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.mail{
+    font-size: 20px;
+    font-weight: bold;
+    /* margin-top: 40px; */
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    /* margin-right: 50px; */
+    margin-bottom: 20px;
+}
+
+.textbox{
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    background: rgba(0, 0, 0, 0.8);
+    color: white;
+}
+
+.titleimg{
+    height: 40px;
+    width: 70px;
+    display: flex;
+    margin-left: 100px;
+    margin-top: 30px;
+}
+.getStarted{
+  border: 3px solid black;
+  background-color: red;
+  color: rgb(240, 0, 0);
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+}
+.lastline{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.eAddress{
+    background-color: rgba(0, 0, 0, 0.7);
+    color: gray;
+    /* justify-content: center;
+    align-items: center; */
+    padding: 9px;
+    margin-right: 10px;
+    font-weight: bold;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.centre-div{
+    /* display: flex; */
+    /* margin-bottom: 10px; */
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 190px;
+    color: white;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+

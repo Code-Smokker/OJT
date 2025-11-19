@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Foodie UI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- BOOTSTRAP CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: whitesmoke;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    /* phone wrapper */
+    .phone {
+      background-color: greenyellow;
+      border-radius: 30px;
+      padding: 16px;
+      width: 100%;
+      max-width: 430px;
+      box-shadow: 0 0 15px gray;
+    }
+
+    .location-pill {
+      background-color: lightyellow;
+      border-radius: 30px;
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .location-pill span {
+      margin-right: 8px;
+      font-size: 16px;
+    }
+
+    .round-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 2px solid black;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: white;
+      font-size: 18px;
+    }
+
+    .search-bar {
+      background-color: lightgreen;
+      border-radius: 40px;
+      padding: 10px 18px;
+      display: flex;
+      align-items: center;
+      margin-top: 18px;
+    }
+
+    .search-bar input {
+      border: none;
+      background-color: transparent;
+      width: 100%;
+      font-size: 14px;
+    }
+
+    .search-bar input:focus {
+      outline: none;
+      box-shadow: none;
+    }
+
+    .veg-toggle {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      font-size: 10px;
+      font-weight: 700;
+      margin-left: 10px;
+    }
+
+    .veg-switch {
+      margin-top: 4px;
+      width: 38px;
+      height: 18px;
+      border-radius: 20px;
+      border: 2px solid black;
+      display: flex;
+      align-items: center;
+      padding: 2px;
+      background-color: white;
+    }
+
+    .veg-switch-inner {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background-color: white;
+      margin-left: auto; /* ON position (right side) */
+      box-shadow: 0 0 0 2px black;
+    }
+
+    .hero-text {
+      margin-top: 20px;
+      font-size: 26px;
+      font-weight: 900;
+      line-height: 1.2;
+      text-align: center;
+      color: darkgreen;
+    }
+
+    .bottom-section {
+      background-color: white;
+      margin: 26px -16px 0 -16px;
+      padding: 26px 20px 34px 20px;
+      border-top-left-radius: 40px;
+      border-top-right-radius: 40px;
+    }
+
+    .popular-title {
+      font-size: 26px;
+      font-weight: 900;
+    }
+
+    .popular-title .highlight {
+      background-color: yellow;
+      display: inline-block;
+      padding: 0 4px;
+    }
+
+    .popular-title .dot {
+      color: orange;
+    }
+
+    .food-card img {
+      border-radius: 20px;
+      width: 100%;
+      height: 170px;
+      object-fit: cover;
+      filter: grayscale(100%);
+    }
+
+    .sold-ribbon {
+      position: absolute;
+      top: 10px;
+      right: 0;
+      transform: rotate(45deg);
+      background-color: red;
+      color: white;
+      font-size: 11px;
+      padding: 4px 28px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<div class="phone">
+
+  <!-- TOP ROW -->
+  <div class="d-flex justify-content-between align-items-center">
+    <div class="location-pill">
+      <span>📍</span>
+      Whitefield, Bengaluru
+    </div>
+    <div class="round-icon">
+      👤
+    </div>
+  </div>
+
+  <!-- SEARCH + VEG MODE -->
+  <div class="d-flex align-items-start mt-1">
+    <div class="flex-grow-1">
+      <div class="search-bar">
+        <span class="me-2">🔍</span>
+        <input type="text" placeholder='Search "biryani".'>
+      </div>
+    </div>
+    <div class="veg-toggle">
+      <span>VEG</span>
+      <span>MODE</span>
+      <div class="veg-switch">
+        <div class="veg-switch-inner"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- HERO TEXT -->
+  <div class="hero-text">
+    Foodie, it’s your turn to hack the menu.
+  </div>
+
+  <!-- WHITE BOTTOM SECTION -->
+  <div class="bottom-section">
+    <div class="popular-title mb-3">
+      Popular <span class="highlight">foods</span><span class="dot">.</span>
+    </div>
+
+    <div class="row g-3">
+      <!-- CARD 1 -->
+      <div class="col-6">
+        <div class="position-relative food-card">
+          <!-- replace "noodles.jpg" with your own image name -->
+          <img src="/public/images/AASTA1.jpeg" alt="Noodles">
+          <div class="sold-ribbon">SOLD OUT</div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col-6">
+        <div class="position-relative food-card">
+          <!-- replace "idli.jpg" with your own image name -->
+          <img src="/public/images/AASTA2.jpeg" alt="Idli">
+          <div class="sold-ribbon">SOLD OUT</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>

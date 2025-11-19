@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YouTube Page</title>
+
+
+  <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      background-color: black;
+      color: white;
+      font-family: Arial, sans-serif;
+    }
+
+    .topbar {
+      background-color: black;
+      padding: 8px 15px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: fixed;
+      width: 100%;
+      border-bottom: 1px solid gray;
+      z-index: 10;
+    }
+
+    .ytlogo {
+      display: flex;
+      align-items: center;
+    }
+
+    .ytbutton {
+      background-color: red;
+      color: white;
+      border: none;
+      padding: 3px 6px;
+      font-weight: bold;
+      border-radius: 3px;
+      margin-right: 5px;
+    }
+
+    .search input {
+      background-color: black;
+      border: 1px solid gray;
+      color: white;
+      padding: 5px;
+      width: 300px;
+    }
+
+    .side {
+      width: 200px;
+      position: fixed;
+      top: 55px;
+      left: 0;
+      background-color: black;
+      height: 100%;
+      padding-top: 10px;
+    }
+
+    .side a {
+      display: block;
+      text-decoration: none;
+      color: white;
+      padding: 8px 15px;
+    }
+
+    .side a:hover {
+      background-color: gray;
+      border-radius: 5px;
+    }
+
+    .main {
+      margin-left: 210px;
+      margin-top: 65px;
+      padding: 10px;
+    }
+
+    .banner {
+      background-color: darkred;
+      height: 180px;
+      border-radius: 5px;
+    }
+
+    .channel {
+      display: flex;
+      align-items: center;
+      margin-top: -40px;
+      padding: 10px;
+    }
+
+    .channel img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 2px solid black;
+    }
+
+    .info {
+      margin-left: 15px;
+    }
+
+    .sub {
+      background-color: white;
+      color: black;
+      border: none;
+      padding: 5px 12px;
+      border-radius: 20px;
+      font-weight: bold;
+    }
+
+    .tabs {
+      margin-top: 15px;
+    }
+
+    .tabs a {
+      color: white;
+      text-decoration: none;
+      margin-right: 15px;
+    }
+
+    .tabs a:hover {
+      text-decoration: underline;
+    }
+
+    .video-box {
+      background-color: #222;
+      border-radius: 5px;
+      padding: 10px;
+      margin-bottom: 20px;
+    }
+
+    .video-box img {
+      width: 100%;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="topbar">
+    <div class="ytlogo">
+      <button class="ytbutton">YT</button>
+      <span style="font-weight:bold;">YouTube</span>
+    </div>
+
+    <div class="search">
+      <input type="text" placeholder="Search">
+      <button class="btn btn-outline-light btn-sm"><i class="bi bi-search"></i></button>
+    </div>
+
+    <div>
+      <i class="bi bi-camera-video mx-2"></i>
+      <i class="bi bi-bell mx-2"></i>
+      <img src="" alt="profile" width="35" height="35" class="rounded-circle">
+    </div>
+  </div>
+
+  <!-- Sidebar -->
+  <div class="side">
+    <a href="#"><i class="bi bi-house-door me-2"></i>Home</a>
+    <a href="#"><i class="bi bi-fire me-2"></i>Trending</a>
+    <a href="#"><i class="bi bi-collection-play me-2"></i>Subscriptions</a>
+    <a href="#"><i class="bi bi-clock-history me-2"></i>History</a>
+    <a href="#"><i class="bi bi-clock me-2"></i>Watch Later</a>
+  </div>
+
+  <!-- Main Content -->
+  <div class="main">
+    <div class="banner"></div>
+
+    <div class="channel">
+      <img src="./public/images/image copy 2.png" alt="channel">
+      <div class="info">
+        <h5>Physics Wallah - Alakh Pandey</h5>
+        <p class="text-secondary">@PhysicsWallah • 12.3M subscribers</p>
+        <button class="sub">Subscribe</button>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <a href="#">Home</a>
+      <a href="#">Videos</a>
+      <a href="#">Shorts</a>
+      <a href="#">Playlists</a>
+      <a href="#">Community</a>
+    </div>
+
+    <!-- Videos -->
+    <div class="row mt-3">
+      <div class="col-md-4">
+        <div class="video-box">
+          <img src="" alt="video">
+          <p class="mt-2 mb-0 fw-bold">Best JEE Strategy 2025 by Alakh Sir</p>
+          <small class="text-secondary">1.2M views • 2 days ago</small>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="video-box">
+          <img src="" alt="video">
+          <p class="mt-2 mb-0 fw-bold">Physics Revision in One Shot</p>
+          <small class="text-secondary">870K views • 1 week ago</small>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="video-box">
+          <img src="" alt="video">
+          <p class="mt-2 mb-0 fw-bold">Motivational Talk by Alakh Sir</p>
+          <small class="text-secondary">2.3M views • 1 month ago</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

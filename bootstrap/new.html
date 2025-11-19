@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../node_modules/bootstrap/dist/css/bootstrap.css">
+    <link rel="stylesheet" href="../node_modules/bootstrap-icons/bootstrap-icons.svg">
+    <STYLE>
+        input:required{
+            border: 2px solid red;
+            border-radius: 5px;
+            padding: 5px;
+        }
+        input:required+span{
+            color: red;
+            font-weight: bold;
+        }
+        input:optional+span{
+            display: none;
+        }
+        input:valid{
+            border: 2px solid green;
+            border-radius: 5px;
+            padding: 5px;
+        }
+        input:valid+span{
+            display: none;
+        }
+        input:valid~ div{
+            display: none;
+        }
+        input:invalid{
+            border: 2px solid orange;
+            border-radius: 5px;
+            padding: 5px;
+        }
+        
+    </STYLE>
+</head>
+<body class="container fluid">
+    <dl class ="border border-success border-4 rounded-4 m-5 p-5">
+        <h2>Register User</h2>
+        <dt>Username</dt>
+        <dd><input type="text" name="username" required><span>*</span></dd>
+        
+         <div>* username is required</div>
+         <dt>Password</dt>
+        <dd><input type="password" name="password" required ><span>*</span></dd>
+        <div>* pwd is required</div>
+        <dt>Age</dt>
+        <dd><input type="AGE" name="age" ></dd>
+        <div>* age is required</div>
+        <dt>Mobile</dt>
+        <dd><input type="mobile no." name="mobile" required ><span>*</span></dd>
+        <div>+91 10 digit phone number</div>
+        
+        <dd>
+            
+   
+    
+
+    
+
+    
+</body>
+</html>

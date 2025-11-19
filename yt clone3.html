@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap-icons/font/bootstrap-icons.css">
+    <style>
+        nav{
+            font-size: 30px;
+            display: flex;
+            flex-direction:row;
+            margin: 20px;   
+            font-family:Arial, Helvetica, sans-serif;
+        }
+        .bi-youtube{
+            margin-left: 25px;
+            color: red;
+        }
+        .youtube{
+            font-size: 25px;  
+            }
+        sup{
+            font-size: 15px;
+        }
+        input{
+            padding: 5px;
+            height: 20px;
+            border-radius:30px 0px 0px 30px;
+            width: 550px;
+            margin-left: 120px;
+            height: 30px;
+            font-size: 18px;
+        }
+        .bi-search{
+            width: 60px;
+            border-radius:0px 30px 30px 0px ;
+            font-size: 20px;
+        }
+        .bi-mic{
+            background-color:black;
+            border-radius: 100px;
+            font-size: 25px;
+            margin-left: 30px;
+            padding-left: 10px;
+            padding-right: 10px;
+            padding-top: 6px;
+        }
+        .bi-plus-lg{
+            margin-left: 135px;
+            background-color: rgb(229, 229, 229);
+            font-size: 26px;
+            padding: 6px;
+            border-radius: 100px;
+        }
+        .create{
+            font-size: 18px;
+            padding: 8px;
+        }
+        .bi-bell-fill{
+            margin-left: 30px;
+            margin-top: 10px;
+        }
+        .k{
+            margin-left: 35px;
+            background-color: rgb(4, 0, 128);
+            color: white;
+            border-radius: 100px;
+            padding-left: 12px;
+            padding-right: 12px;
+            padding-top: 4px;
+        }
+
+        .both{
+            display: grid;
+            grid-template-columns: 1fr 7fr;
+        }
+        
+        .left{
+            
+            font-size: 30px;
+            margin-top: 20px;
+            margin-left: 20px;
+        } 
+        div{
+            font-size: 18px;
+            margin-bottom: 20px;
+        } 
+        
+        .pw{
+            display: grid;
+            grid-template-columns: 1fr 4.5fr;
+        }   
+        .al{
+            font-size: 35px;
+            font-family:Georgia, 'Times New Roman', Times, serif ;
+            font-weight: bold;
+        } 
+        .a{
+            font-weight: bold;
+        }
+        .blue{
+            color: blue;
+        }
+        .s{
+            background-color: black;
+            color: white;
+            border-radius: 20px;
+            width: 80px;
+            padding: 8px;
+            padding-left: 10px;
+        }
+        .windows{
+            color: rgb(39, 31, 31);
+            font-size: larger;
+
+        }
+        
+    </style>
+    
+</head>
+<body>
+    <nav>
+         <span class="bi bi-list"></span>
+         <span class="bi bi-youtube"></span><span class="youtube">YouTube<sup>IN</sup></span>
+         <input class="search" type="text" placeholder="search"> <button class="bi bi-search"></button>
+         <span class="bi bi-mic"></span>
+         <span class="bi bi-plus-lg">&nbsp;<span class="create">Create</span></span>  
+         <span class="bi bi-bell-fill"></span> 
+         <span class="k">K</span>  
+    </nav>
+
+<div class="both">
+    <div class="left">
+      <span class="bi bi-house-door"></span>
+      <div>Home</div>
+      <span class="bi bi-file-earmark-play"></span>
+      <div>Shorts</div>
+      <span class="bi bi-play-btn"></span>
+      <div>Subscribe</div>
+      <span class="bi bi-person-circle"></span>
+      <div>You</div>
+    </div>
+
+    <div class="right">
+        <div class="pandey">
+            <img src="./public/images/image copy.png" width="1170px">
+        </div>
+
+        <div class="pw">
+            <div>
+             <img src="./public/images/image copy 2.png" width="200px"> 
+            </div>
+            <div>
+             <span class="al"> Physics Wallah - Alakh Pandey</span> &nbsp; <span class="bi bi-check-circle-fill"></span>
+             <div>
+                <p><span class="a">@PhysicsWallah</span> • 13.9M subscribers • 1.6K videos</p>
+             </div>
+             <div>
+                <span>Physics is <a href="">..more</a></span>
+             </div>
+             <div><span class="blue">physicswallah.onelink.me/ZAZB/PWAppWEb</span> and 7 more links</div>
+             <div class="s">Subscribe</div>
+        </div>   
+    </div>
+    
+    <div>
+            <div class="windows">
+                <span>Home</span>&nbsp;&nbsp;&nbsp;<span>Videos</span>&nbsp;&nbsp;&nbsp;<span>Shorts</span>&nbsp;&nbsp;&nbsp;<span>Live</span>&nbsp;&nbsp;&nbsp;<span>Courses</span>&nbsp;&nbsp;&nbsp;<span>Playlist</span>&nbsp;&nbsp;&nbsp;<span>Posts</span>
+            </div>
+            <iframe src="https://youtu.be/-AJGE_8htCI?si=0_BZ0bLhPj59Mt7A" frameborder="2"></iframe>
+   </div>
+</div>
+
+</body>
+</html>
